@@ -1,74 +1,61 @@
-# E-Commerce Sales Analysis
+# Ecommerce Sales Dashboard
 
-## Project Overview
-This project analyzes the Sample Superstore dataset using MySQL and Power BI to uncover business insights related to sales, profit, customers, products, and regional performance. SQL was used for data analysis, while Power BI was used to build an interactive dashboard for effective business reporting.
-
-## Tools & Technologies
-- MySQL
-- Power BI
-- Microsoft Excel
-
-## Dataset
-- Dataset: Superstore
-- Total Records: 9,994
-- Total Columns: 21
-
-## SQL Analysis
-The following business questions were answered using SQL:
-
-- Total Records
-- Total Sales
-- Total Profit
-- Total Orders
-- Total Customers
-- Sales by Category
-- Top 10 Products by Sales
-- Top 10 Customers by Sales
-- Most Profitable Categories
-- Loss-Making Products
-- Sales by Region
-- Profit by State
-- Top 10 Cities by Sales
-- Sales by Customer Segment
-- Average Discount by Category
-- Impact of Discount on Profit
-
-## SQL Concepts Used
-- SELECT
-- GROUP BY
-- ORDER BY
-- HAVING
-- Aggregate Functions (SUM, COUNT, AVG)
-- DISTINCT
-- LIMIT
-- ROUND
-
-## Power BI Dashboard
-The dashboard includes:
-
-- Cards (Total Sales, Total Profit, Total Orders, Total Customers, Profit Margin)
-- Monthly Sales Trend
-- Sales by Category
-- Profit by Category
-- Sales by Region
-- Top Selling Products
-- Sales by Customer Segment
-
-## Key Insights
-- Technology category generated the highest sales.
-- The West region contributed the highest revenue.
-- A small number of products generated a significant portion of total sales.
-- Higher discounts generally resulted in lower profitability.
-- Customer purchasing behavior varied across different segments.
-
-## Project Outcome
-This project demonstrates practical skills in:
-
-- SQL Data Analysis
-- Business Intelligence
-- Dashboard Development
-- Data Visualization
-- Business Insight Generation
-
-## Dashboard
 ![Dashboard](Dashboard.png)
+
+## 📊 Project Overview
+This project analyzes Ecommerce sales data using Power BI to track sales performance, order trends, delivery status, and payment status.
+
+Dataset includes order details, product categories, regions, payment methods, and delivery performance.
+
+## 📈 Key KPIs
+- **Total Sales (Total Cost):** 252M
+- **Total Orders:** 2K
+- **Total Quantity Sold:** 102K
+- **Average Order Value:** 126.20K
+
+## 🔍 Key Insights
+
+**1. Sales by Category**
+- IT Equipment is the highest selling category
+- Followed by Furniture and Office Supplies
+- Lowest selling categories are Electronics and Industrial Tools
+
+**2. Sales by Year**
+- 2023: 90M
+- 2024: 70M (Sales Down)
+- 2025: 92M (Sales Recovered)
+
+**3. Delivery Status**
+- 60.35% Orders Delivered On Time
+- 39.65% Orders Delayed
+
+**4. Payment Status**
+- 50.81% Payments Paid
+- 49.19% Payments Pending
+
+**5. Sales by Month**
+- Sales are high in January, March, June, August and December
+- Sales are low in April, July and September
+
+## 📊 Dashboard Contains
+- 4 KPI Cards - Total Sales, Orders, Quantity, Average
+- Sales by Product Category - Bar Chart
+- Sales by Year - Column Chart
+- Sales by Month - Line Chart
+- Delivery Status - Donut Chart
+- Payment Status - Donut Chart
+- Slicers for Year, Region, Category and Payment Method
+
+## 🛠️ Tools Used
+- Power BI
+- SQL
+- Excel / CSV
+
+## 📁 Files in this Repo
+- `Ecommerce Sales.pbix` - Power BI Dashboard File
+- `Superstore.csv` - Dataset
+- `superstore_analysis.sql` - SQL Queries
+- `Dashboard.png` - Dashboard Screenshot
+
+## 👤 Author
+**Pradeep Dagar**
