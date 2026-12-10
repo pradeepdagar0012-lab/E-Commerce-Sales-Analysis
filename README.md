@@ -2,18 +2,18 @@
 
 ![Dashboard](Dashboard.png)
 
-## 📊 Project Overview
+##Project Overview
 This project analyzes Ecommerce sales data using Power BI to track sales performance, order trends, delivery status, and payment status.
 
 Dataset includes order details, product categories, regions, payment methods, and delivery performance.
 
-## 📈 Key KPIs
+##Key KPIs
 - **Total Sales (Total Cost):** 252M
 - **Total Orders:** 2K
 - **Total Quantity Sold:** 102K
 - **Average Order Value:** 126.20K
 
-## 🔍 Key Insights
+##Key Insights
 
 **1. Sales by Category**
 - IT Equipment is the highest selling category
@@ -37,7 +37,7 @@ Dataset includes order details, product categories, regions, payment methods, an
 - Sales are high in January, March, June, August and December
 - Sales are low in April, July and September
 
-## 📊 Dashboard Contains
+##Dashboard Contains
 - 4 KPI Cards - Total Sales, Orders, Quantity, Average
 - Sales by Product Category - Bar Chart
 - Sales by Year - Column Chart
@@ -46,16 +46,16 @@ Dataset includes order details, product categories, regions, payment methods, an
 - Payment Status - Donut Chart
 - Slicers for Year, Region, Category and Payment Method
 
-## 🛠️ Tools Used
+##Tools Used
 - Power BI
 - SQL
 - Excel / CSV
 
-## 📁 Files in this Repo
+##Files in this Repo
 - `Ecommerce Sales.pbix` - Power BI Dashboard File
 - `Superstore.csv` - Dataset
 - `superstore_analysis.sql` - SQL Queries
 - `Dashboard.png` - Dashboard Screenshot
 
-## 👤 Author
+##Author
 **Pradeep Dagar**
